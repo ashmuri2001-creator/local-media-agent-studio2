@@ -1,0 +1,7 @@
+outputs/
+jobs/
+bridge_token.json
+__pycache__/
+*.pyc
+.pytest_cache/
+voices/

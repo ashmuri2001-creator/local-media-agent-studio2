@@ -1,0 +1,69 @@
+{
+  "schema_version": "2.0",
+  "project_name": "arabic_studio_project",
+  "hardware": {
+    "device": "ASUS ROG Strix G614JV",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "vram_gb": 8,
+    "ram_gb": 32
+  },
+  "endpoints": {
+    "ollama_url": "http://127.0.0.1:11434",
+    "comfyui_url": "http://127.0.0.1:8188",
+    "comfyui_path": "F:\\ComfyUI-0.47.0\\ComfyUI-0.47.0"
+  },
+  "models": {
+    "llm": "qwen3.5:4b",
+    "image_engine": "Juggernaut_RunDiffusionPhoto2_Lightning_4Steps.safetensors",
+    "video_engine": "wan2.1_vace_1.3B_fp16.safetensors",
+    "voice_engine": "Piper (offline) + XTTS-v2 (consent-gated)",
+    "lip_sync": true,
+    "music_bed": false
+  },
+  "security": {
+    "pairing_token_file": "bridge_token.json",
+    "max_body_bytes": 268435456,
+    "rate_limit_per_min": 30,
+    "produce_rate_limit_per_min": 6,
+    "guardian_rate_limit_per_min": 60,
+    "origin_allowlist": [
+      "http://localhost:3000",
+      "http://127.0.0.1:3000",
+      "http://localhost:5173",
+      "http://127.0.0.1:5173",
+      "http://localhost:8787",
+      "http://127.0.0.1:8787"
+    ],
+    "audit_log": "outputs/audit_log.jsonl"
+  },
+  "privacy": {
+    "offline_strict": true,
+    "allow_voice_cloning": true,
+    "consent_file": "voices/consent_registry.json"
+  },
+  "watchdog": {
+    "services": {
+      "comfyui": { "restart_command": null },
+      "bridge": { "restart_command": null },
+      "guardian": { "restart_command": null }
+    }
+  },
+  "pipeline": {
+    "brief": "مقدم أخبار بشري واقعي في استوديو حديث يتحدث باللغة العربية الفصحى عن مستقبل الذكاء الاصطناعي المحلي في 3 مشاهد متتابعة.",
+    "motion_engine": "fast_lightning",
+    "output_type": "video",
+    "video_mode": "photoreal_human",
+    "voice_mode": "msa_fusha",
+    "aspect_ratio": "16:9",
+    "width": 1280,
+    "height": 704,
+    "scene_count": 3,
+    "clip_seconds": 4,
+    "use_nvenc": true,
+    "enable_lip_sync": true,
+    "ffmpeg_timeout_sec": 900,
+    "flush_vram_between_stages": true,
+    "comfy_flags": "--enable-dynamic-vram --reserve-vram 1.0 --fp8_e4m3fn-unet",
+    "style_hint": "Photorealistic 35mm cinema portrait, natural skin texture, soft key lighting, realistic micro-expressions"
+  }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "الفصل الأول — التمهيد وبناء العالم",
+    "speaker": "الراوي الرئيسي",
+    "duration_sec": 4,
+    "narration_ar": "فِي هَذَا الصَّمْتِ الْمُشْبَعِ بِالْهَيْبَةِ، مقدم أخبار بشري واقعي في استوديو حديث يتحدث باللغة العربية الفصحى عن مستقبل الذكاء الاصطناعي المحلي في 3 مشاهد متتابعة..",
+    "visual_prompt_en": "medium shot framing upper body and deliberate stage blocking, shot on 85mm portrait telephoto lens, shallow depth of field, creamy background bokeh, subject conveying الهيبة والتأمل, inspired by: مقدم أخبار بشري واقعي في استوديو حديث يتحدث باللغة العربية الفصحى عن مستقبل الذكاء الاصطناعي المحلي في 3 مشاهد متتابعة., Photorealistic 35mm cinema portrait, natural skin texture, soft key lighting, realistic micro-expressions, motivated lighting, authentic blocking, filmic color separation, no text, no watermark, slow dolly push-in camera move, volumetric light shafts, atmospheric depth",
+    "camera_move": "slow_push",
+    "lighting_mood": "volumetric"
+  },
+  {
+    "id": 2,
+    "title": "الفصل الثاني — تصاعد الصراع الداخلي",
+    "speaker": "الراوي الرئيسي",
+    "duration_sec": 4,
+    "narration_ar": "لَقَدْ حَانَتِ اللَّحْظَةُ الَّتِي يَنْكَشِفُ فِيهَا الْمَعْنَى: هُنَا يَتَصَاعَدُ الْحِسُّ بِـالهيبة والتأمل فِي حُضُورِ الراوي الرئيسي.",
+    "visual_prompt_en": "tight emotional close-up capturing micro-expressions and eye catchlight, shot on 85mm portrait telephoto lens, shallow depth of field, creamy background bokeh, subject conveying الهيبة والتأمل, inspired by: مقدم أخبار بشري واقعي في استوديو حديث يتحدث باللغة العربية الفصحى عن مستقبل الذكاء الاصطناعي المحلي في 3 مشاهد متتابعة., Photorealistic 35mm cinema portrait, natural skin texture, soft key lighting, realistic micro-expressions, motivated lighting, authentic blocking, filmic color separation, no text, no watermark, subtle cinematic handheld motion, low-key high contrast chiaroscuro lighting",
+    "camera_move": "handheld",
+    "lighting_mood": "moody_dark"
+  },
+  {
+    "id": 3,
+    "title": "الفصل الثالث — الذروة والانفراج",
+    "speaker": "الراوي الرئيسي",
+    "duration_sec": 4,
+    "narration_ar": "تَتَقَاطَعُ الْإِرَادَةُ مَعَ الْقَدَرِ، وَبِشُعُورٍ مِنَ الهيبة والتأمل، يَكْتَمِلُ الْمَشْهَدُ.",
+    "visual_prompt_en": "low-angle heroic perspective looking slightly upward, shot on 85mm portrait telephoto lens, shallow depth of field, creamy background bokeh, subject conveying الهيبة والتأمل, inspired by: مقدم أخبار بشري واقعي في استوديو حديث يتحدث باللغة العربية الفصحى عن مستقبل الذكاء الاصطناعي المحلي في 3 مشاهد متتابعة., Photorealistic 35mm cinema portrait, natural skin texture, soft key lighting, realistic micro-expressions, motivated lighting, authentic blocking, filmic color separation, no text, no watermark, gentle rising crane shot, warm golden hour sunlight, long shadows",
+    "camera_move": "crane_up",
+    "lighting_mood": "golden_hour"
+  }
+]
